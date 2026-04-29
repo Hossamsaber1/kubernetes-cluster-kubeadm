@@ -143,7 +143,7 @@ Run on master:
 kubectl get nodes
 
 ```
-![pods](/screenshots/pods-running.PNG)
+![node](/screenshots/cluster-ready.PNG)
 Expected output:
 
 ```text
