@@ -141,9 +141,9 @@ Run on master:
 
 ```bash
 kubectl get nodes
-![pods](/screenshots/pods-running.PNG)
-```
 
+```
+![pods](/screenshots/pods-running.PNG)
 Expected output:
 
 ```text
